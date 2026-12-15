@@ -1,0 +1,15 @@
+# Data, runs and outputs are never committed (see README, Data).
+data/*
+!data/frb_h15_treasury_daily.parquet
+!data/README.md
+plans/
+results/
+econ/
+tables/
+figures-out/
+preprocess/target/
+preprocess/matched/target/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.DS_Store

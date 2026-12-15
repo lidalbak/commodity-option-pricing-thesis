@@ -1,0 +1,27 @@
+{
+  "source": "data/options/copper/normalized.parquet",
+  "source_file_id": "a79be3b788b788bbfb13112147f72bfb2101a9483feed05407c48432861e02f5",
+  "futures": "data/futures/copper/futures_daily.parquet",
+  "rates": "data/frb_h15_treasury_daily.parquet",
+  "product_config": "configs/products/copper.json",
+  "output": "data/datasets/copper-matched",
+  "start": "2011-01-01",
+  "end": "2022-08-03",
+  "lookback": 30,
+  "annual_sessions": 252.0,
+  "max_rate_age_days": 7,
+  "min_expiry_days": 7,
+  "max_expiry_days": 730,
+  "price_tolerance": 0.1,
+  "representation": "lognormal",
+  "normalization_scale": null,
+  "min_moneyness": 0.5,
+  "max_moneyness": 1.5,
+  "provisional": true,
+  "assumptions": "Bounded engineering sample, not final research approval. HX/HG identity and source decoding remain explicitly provisional; use separate declared strike/premium units, historical named-April2016 mapping transition and actual supplied expiry. Tolerance is two candidate premium ticks in cents/lb, fixed before metric fitting. Same-contract/date settlements, 30 strictly earlier increments, lagged Treasury yield proxy (not a bootstrapped or vintage curve), chronological splits; no filling, continuous futures or source IV/delta features. See docs/data/commodity-options-intake.md and product evidence.",
+  "source_verification": {
+    "verified": true,
+    "normalized_sha256": "9c5ce60e8f8f0cdc20fb7bde4a3edf5b6954a3ba4dedb7951a53ebbdf7762e58",
+    "evidence": "Lossless source-intake full-cell replay, outputs/source-intake/2026-09-17/verified_sources.parquet and intake manifests; confirms bytes/typing, not product identity or economic encoding."
+  }
+}

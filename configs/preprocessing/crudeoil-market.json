@@ -1,0 +1,27 @@
+{
+  "source": "data/options/crudeoil/normalized.parquet",
+  "source_file_id": "b225ae6e6d5ef8837b3892f258903fbcd3a42b93634a9fcccde7da3cf6443c51",
+  "futures": "data/futures/crudeoil-v1/futures_daily.parquet",
+  "rates": "data/frb_h15_treasury_daily.parquet",
+  "product_config": "configs/products/crudeoil.json",
+  "output": "data/datasets/crudeoil-matched",
+  "start": "2011-01-01",
+  "end": "2022-08-03",
+  "lookback": 30,
+  "annual_sessions": 252.0,
+  "max_rate_age_days": 7,
+  "min_expiry_days": 7,
+  "max_expiry_days": 730,
+  "price_tolerance": 0.02,
+  "representation": "normal",
+  "normalization_scale": 100.0,
+  "min_moneyness": 0.5,
+  "max_moneyness": 1.5,
+  "provisional": true,
+  "assumptions": "Bounded engineering sample, not final research approval. Candidate LO/CL premium-paid American options and USD/barrel, source identity provisional. SAME normal representation for all crude rows, including positive/zero/negative F and K: increments deltaF/100, moneyness(F-K)/100, targetpremium/100 and additive-American benchmark; fixed100USD/barrel is not a fitted scaler or a price repair. No lognormal ratio-moneyness/upper-bound filter. Nonnegative premium including zero, actual supplied expiry and named-month underlying. Tolerance two ordinary premium ticks USD/barrel fixed before metrics. Lagged Treasury yield proxy, strictly prior30increments; no filling/continuous futures/IV-delta inputs. See canonical commodity guide.",
+  "source_verification": {
+    "verified": true,
+    "normalized_sha256": "23775ddf88c27c11ac97fab189bb564c54a6ac23e853da1e12ca311bdda8e646",
+    "evidence": "Lossless source-intake full-cell replay, outputs/source-intake/2026-09-17/verified_sources.parquet and intake manifests; confirms source bytes/typing, not original vendor product/price convention."
+  }
+}

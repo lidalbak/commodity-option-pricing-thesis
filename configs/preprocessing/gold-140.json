@@ -1,0 +1,21 @@
+{
+  "source": "data/raw/gold.csv",
+  "futures": "data/futures/gold/futures_daily.parquet",
+  "rates": "data/frb_h15_treasury_daily.parquet",
+  "product_config": "configs/products/gold.json",
+  "output": "data/datasets/gold-140",
+  "start": "2011-01-01",
+  "end": "2022-08-03",
+  "lookback": 140,
+  "annual_sessions": 252.0,
+  "max_rate_age_days": 7,
+  "min_expiry_days": 7,
+  "max_expiry_days": 730,
+  "min_moneyness": 0.5,
+  "max_moneyness": 1.5,
+  "price_tolerance": 0.2,
+  "strike_multiplier": 1.0,
+  "premium_multiplier": 1.0,
+  "provisional": true,
+  "assumptions": "Separate 140-return horizon adaptation of gold-matched-v2 using identical saved sources and sample rules. Original gold bundle is unchanged. Existing individual-futures history only: insufficient 140-return windows remain explicit rejections, without filling or acquisition. Stored realized volatility uses all 140 returns; an experiment may explicitly derive a 30-return comparator from their suffix. Log returns, contract-specific windows, settlement labels, candidate premium-paid American conventions and lagged Treasury proxy remain commodity adaptations, not exact SPX-paper replication. Historical source identity, units and timing remain provisional. No training authorization is implied."
+}

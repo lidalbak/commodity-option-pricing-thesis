@@ -1,0 +1,25 @@
+{
+  "exchange": "CMX",
+  "future_product": "HG",
+  "expiry_month_offset": -1,
+  "approved_for_preprocessing": true,
+  "approval_evidence": "Approved for bounded PROVISIONAL engineering, not final research certification. Full-source controls and copper date-regime replay passed: manifests SHA878c4ace5d51ae0e758107b5e231cc2bb836f9841af4aca3f1d0deb1fb080ddd and8351bfc201286dde0253849a80b17455f6f6b6413e067357d45204c782483aa1 under outputs/multi-commodity/2026-09-17/encoding-controls. Requires copper-futures-v2 explicit settlement conversion from2013-05-28, corroborated by contemporaneous CFTC/Nadex Reuters scale-change filing SHA8565ca6f6fa22d9f955d9f408c6aa39d2239e93ae679fc0b7ca04039ccb75ab0. Original export metadata remains provisional. Known0.35cent intrinsic shortfall is rejected, not repaired.",
+  "decoding_regimes": [{
+    "id": "study-copper-candidate-cents",
+    "start": "2011-01-01", "end": "2022-08-03",
+    "strike": {"kind": "linear", "multiplier": 1.0},
+    "premium": {"kind": "linear", "multiplier": 100.0},
+    "source_strike_unit": "candidate cents/lb",
+    "source_premium_unit": "candidate USD/lb",
+    "price_unit": "cents/lb",
+    "evidence": "COMEX 14-244 pp4,8-9 establishes economic premium/strike units; saved source control panel and LSEG HG histories require joint validation. This is not an export-format certificate."
+  }],
+  "mapping_regimes": [
+    {"id": "copper-pre-april-2016", "start_option": "2010-01", "end_option": "2016-03",
+     "month_mapping": {"1":{"month":1,"year_offset":0},"2":{"month":2,"year_offset":0},"3":{"month":3,"year_offset":0},"4":{"month":4,"year_offset":0},"5":{"month":5,"year_offset":0},"6":{"month":6,"year_offset":0},"7":{"month":7,"year_offset":0},"8":{"month":8,"year_offset":0},"9":{"month":9,"year_offset":0},"10":{"month":10,"year_offset":0},"11":{"month":11,"year_offset":0},"12":{"month":12,"year_offset":0}},
+     "evidence":"COMEX submission 15-296: previous same-named-month mapping; source product identity provisional."},
+    {"id": "copper-from-april-2016", "start_option": "2016-04", "end_option": "2024-12",
+     "month_mapping": {"1":{"month":3,"year_offset":0},"2":{"month":3,"year_offset":0},"3":{"month":3,"year_offset":0},"4":{"month":5,"year_offset":0},"5":{"month":5,"year_offset":0},"6":{"month":7,"year_offset":0},"7":{"month":7,"year_offset":0},"8":{"month":9,"year_offset":0},"9":{"month":9,"year_offset":0},"10":{"month":12,"year_offset":0},"11":{"month":12,"year_offset":0},"12":{"month":12,"year_offset":0}},
+     "evidence":"COMEX submission 15-296: switch applies to named April2016 contracts, not September2015 observation dates."}
+  ]
+}

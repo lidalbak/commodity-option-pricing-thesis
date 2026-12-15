@@ -1,0 +1,17 @@
+{
+  "exchange": "CBT", "future_product": "W", "expiry_month_offset": -1,
+  "approved_for_preprocessing": true,
+  "approval_evidence": "Approved for bounded PROVISIONAL Chicago-wheat engineering, supported by exact CBOT W futures metadata and full matched source price/pair controls across the study period, not filename alone. Replayed full-control manifest SHA878c4ace5d51ae0e758107b5e231cc2bb836f9841af4aca3f1d0deb1fb080ddd, historical CBOT14A ordinary-series rules and all-source eighth-digit/grid diagnostics. Original export product identifier and encoding remain inferred; no assertion of direct vendor source certification or pooling with KC wheat. Unresolved fractional encodings and financial/calendar failures are explicit rejections.",
+  "decoding_regimes": [{
+    "id":"study-wheat-candidate-packed-eighths", "start":"2011-01-01", "end":"2022-08-03",
+    "strike":{"kind":"linear","multiplier":1.0},
+    "premium":{"kind":"packed_eighths","multiplier":1.0},
+    "source_strike_unit":"candidate cents/bushel",
+    "source_premium_unit":"candidate packed whole cents plus eighth digit; nonintegers rejected",
+    "price_unit":"cents/bushel",
+    "evidence":"CME 2019 grain fact card pp2-3 supports economic units and eighth-cent tick; full source integer terminal-digit analysis supports but does not certify export decoding. Fractional raw premiums are not silently converted."
+  }],
+  "mapping_regimes":[{"id":"ordinary-chicago-wheat-standard-serial","start_option":"2010-01","end_option":"2024-12",
+    "month_mapping":{"1":{"month":3,"year_offset":0},"2":{"month":3,"year_offset":0},"3":{"month":3,"year_offset":0},"4":{"month":5,"year_offset":0},"5":{"month":5,"year_offset":0},"6":{"month":7,"year_offset":0},"7":{"month":7,"year_offset":0},"8":{"month":9,"year_offset":0},"9":{"month":9,"year_offset":0},"10":{"month":12,"year_offset":0},"11":{"month":12,"year_offset":0},"12":{"month":12,"year_offset":0}},
+    "evidence":"CBOT submission12-135 p12 rule14A01.A and June2015 grain hedging guide p61; ordinary Chicago standard/serial contracts only; source wheat identity remains provisional."}]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "data/options/wheat/normalized.parquet",
+  "source_file_id": "fcb3d427fc2fa341d6f3581a1f474acd31db0076f50fe8fe8c71f80181c27295",
+  "futures": "data/futures/wheat/futures_daily.parquet",
+  "rates": "data/frb_h15_treasury_daily.parquet",
+  "product_config": "configs/products/wheat.json",
+  "output": "data/datasets/wheat-matched",
+  "start": "2011-01-01",
+  "end": "2022-08-03",
+  "lookback": 30,
+  "annual_sessions": 252.0,
+  "max_rate_age_days": 7,
+  "min_expiry_days": 7,
+  "max_expiry_days": 730,
+  "price_tolerance": 0.25,
+  "representation": "lognormal",
+  "normalization_scale": null,
+  "min_moneyness": 0.5,
+  "max_moneyness": 1.5,
+  "provisional": true,
+  "assumptions": "Bounded engineering sample, not final research approval. Chicago ordinary wheat option identity requires controls, not a filename assertion; never pool Chicago and KC hypotheses. Packed-eighth integer decoding remains explicit/provisional; fractional tokens rejected without guessed conversion. Actual supplied expiry, ordinary serial mapping, two-premium-tick tolerance in cents/bushel fixed before metrics, same-contract/date futures and 30 strictly prior increments. Lagged Treasury yield proxy is not a bootstrapped/vintage curve. No filling, continuous futures, source IV/delta inputs or training in this acquisition task.",
+  "source_verification": {
+    "verified": true,
+    "normalized_sha256": "9ba224ef33550b2bb05fdc11ae451af055aeb4880ad20abd6f8962ec8baf665a",
+    "evidence": "Lossless source-intake full-cell replay, outputs/source-intake/2026-09-17/verified_sources.parquet and intake manifests; confirms bytes/typing only, not wheat product identity or encoding."
+  }
+}

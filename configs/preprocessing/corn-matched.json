@@ -1,0 +1,27 @@
+{
+  "source": "data/options/corn/normalized.parquet",
+  "source_file_id": "1208c0fc4c800318fcbeaf277fb64e64da968d76b3f057cf87dc19fd784543ed",
+  "futures": "data/futures/corn/futures_daily.parquet",
+  "rates": "data/frb_h15_treasury_daily.parquet",
+  "product_config": "configs/products/corn.json",
+  "output": "data/datasets/corn-matched",
+  "start": "2011-01-01",
+  "end": "2022-08-03",
+  "lookback": 30,
+  "annual_sessions": 252.0,
+  "max_rate_age_days": 7,
+  "min_expiry_days": 7,
+  "max_expiry_days": 730,
+  "price_tolerance": 0.25,
+  "representation": "lognormal",
+  "normalization_scale": null,
+  "min_moneyness": 0.5,
+  "max_moneyness": 1.5,
+  "provisional": true,
+  "assumptions": "Bounded engineering sample, not final research approval. Ordinary CBOT corn option identity and packed-eighth source decoding remain explicit hypotheses supported by controls; fractional/invalid packed tokens are rejected, not reinterpreted. No short-dated-new-crop equivalence assumed. Actual supplied expiry replaces artificial source ttm. Tolerance is two premium ticks in cents/bushel, fixed before metric fitting. Exact individual-futures joins, 30 strictly prior increments and lagged Treasury yield proxy; no imputation, continuous futures, IV/delta model inputs or look-ahead. See canonical commodity guide.",
+  "source_verification": {
+    "verified": true,
+    "normalized_sha256": "efc605a3dc33898e26112e42a790fb42b2a3861bd8ecadc808f2db946d7ef2dc",
+    "evidence": "Lossless full-cell replay and source-selection receipt in outputs/source-intake/2026-09-17: uses complete corn (1).csv; truncated corn.csv retained but not pooled. Confirms bytes/typing, not export economic encoding."
+  }
+}

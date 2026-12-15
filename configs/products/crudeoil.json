@@ -1,0 +1,14 @@
+{
+  "exchange": "NYM", "future_product": "CL", "expiry_month_offset": -1,
+  "approved_for_preprocessing": true,
+  "approval_evidence": "Approved for bounded PROVISIONAL LO/CL premium-paid American engineering, supported by exact NYMEX CL futures metadata, historical corresponding-delivery-month rule and full matched source controls; replayed manifest SHA878c4ace5d51ae0e758107b5e231cc2bb836f9841af4aca3f1d0deb1fb080ddd. Original export identity remains inferred. USD/barrel, one fixed normal representation withS100 for all crude rows; signed strikes/zero premiums preserved. Native negative-May2020 futures control retained even where outside eligible option sample dates. Conflicting supplied expiries and intrinsic failures are rejected, not repaired.",
+  "decoding_regimes":[{
+    "id":"study-wti-candidate-usd", "start":"2011-01-01", "end":"2022-08-03",
+    "strike":{"kind":"linear","multiplier":1.0},"premium":{"kind":"linear","multiplier":1.0},
+    "source_strike_unit":"candidate USD/barrel, signed", "source_premium_unit":"candidate USD/barrel",
+    "price_unit":"USD/barrel", "evidence":"NYMEX filing12-270 p5 rule310.06 economic premium units; exact same-contract/date futures control panels required. Negative source strikes are preserved."
+  }],
+  "mapping_regimes":[{"id":"wti-same-named-month","start_option":"2010-01","end_option":"2024-12",
+    "month_mapping":{"1":{"month":1,"year_offset":0},"2":{"month":2,"year_offset":0},"3":{"month":3,"year_offset":0},"4":{"month":4,"year_offset":0},"5":{"month":5,"year_offset":0},"6":{"month":6,"year_offset":0},"7":{"month":7,"year_offset":0},"8":{"month":8,"year_offset":0},"9":{"month":9,"year_offset":0},"10":{"month":10,"year_offset":0},"11":{"month":11,"year_offset":0},"12":{"month":12,"year_offset":0}},
+    "evidence":"NYMEX filing16-404 AppendixB p91 old310.05(B): corresponding delivery month; futures expiry preceding named delivery month; source LO identity remains provisional."}]
+}

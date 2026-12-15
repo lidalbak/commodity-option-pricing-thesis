@@ -1,0 +1,19 @@
+[package]
+name = "commodity-matched-preprocess"
+version = "0.2.0"
+edition = "2024"
+
+[dependencies]
+commodity-preprocess = { path = ".." }
+anyhow = "1"
+chrono = { version = "0.4", features = ["serde"] }
+polars = { version = "=0.53.0", default-features = false, features = ["parquet", "dtype-date", "dtype-i16"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+
+[profile.dev]
+debug = 0
+
+[profile.release]
+debug = 0

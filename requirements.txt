@@ -1,0 +1,9 @@
+# Versions used for every result in the thesis (Python 3.11.17).
+# On a CUDA machine install torch from https://download.pytorch.org/whl/cu128 (2.10.0+cu128).
+numpy==2.4.6
+polars==1.44.1
+pyarrow==25.0.1
+scipy==1.17.1
+torch==2.10.0
+matplotlib==3.11.1
+pytest>=8

@@ -1,0 +1,15 @@
+{
+  "exchange": "CME", "future_product": "LH", "expiry_month_offset": 0,
+  "approved_for_preprocessing": true,
+  "approval_evidence": "Approved for bounded PROVISIONAL post-transition lean-hog engineering using exact CME LH futures metadata, ordinary monthly rules, source strike ladders and matched control panels; replayed full-control manifest SHA878c4ace5d51ae0e758107b5e231cc2bb836f9841af4aca3f1d0deb1fb080ddd. Strike factor0.1 remains an explicitly inferred export convention, not vendor-certified. Legitimate half-tick0.0125 premiums are not blanket-rejected as off-grid. Nine native missing settlements remain missing; no price/window filling.",
+  "decoding_regimes":[{
+    "id":"study-leanhogs-candidate-strike-tenths", "start":"2011-01-01", "end":"2022-08-03",
+    "strike":{"kind":"linear","multiplier":0.1},"premium":{"kind":"linear","multiplier":1.0},
+    "source_strike_unit":"candidate tenths of a cent/lb display code",
+    "source_premium_unit":"candidate cents/lb", "price_unit":"cents/lb",
+    "evidence":"CME filing12-364 p83 rules152A01.C/E economic cents/lb units; source strike factor requires matched-futures and call/put panel checks, not tick plausibility alone."
+  }],
+  "mapping_regimes":[{"id":"lean-hogs-regular-months","start_option":"2010-01","end_option":"2024-12",
+    "month_mapping":{"2":{"month":2,"year_offset":0},"4":{"month":4,"year_offset":0},"5":{"month":5,"year_offset":0},"6":{"month":6,"year_offset":0},"7":{"month":7,"year_offset":0},"8":{"month":8,"year_offset":0},"10":{"month":10,"year_offset":0},"12":{"month":12,"year_offset":0}},
+    "evidence":"CME regular lean-hog monthly option/future matching; no post-November25-2024 serial-month availability back-applied; supplied expiry is in named month."}]
+}

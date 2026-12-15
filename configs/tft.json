@@ -1,0 +1,13 @@
+{
+  "models": ["tft_mlp"],
+  "target_scale": "train_minmax",
+  "epochs": 200,
+  "patience": 20,
+  "gradient_clip": null,
+  "limits": {"train": 50000, "validation": 10000, "test": null},
+  "sample_seed": 17,
+  "rv_lookback": 30,
+  "tree_steps": 256,
+  "device": "cuda",
+  "threads": 2
+}

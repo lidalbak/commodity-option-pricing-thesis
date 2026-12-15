@@ -1,0 +1,21 @@
+{
+  "source": "data/raw/gold.csv",
+  "futures": "data/futures/gold/futures_daily.parquet",
+  "rates": "data/frb_h15_treasury_daily.parquet",
+  "product_config": "configs/products/gold.json",
+  "output": "data/datasets/gold-matched",
+  "start": "2011-01-01",
+  "end": "2022-08-03",
+  "lookback": 30,
+  "annual_sessions": 252.0,
+  "max_rate_age_days": 7,
+  "min_expiry_days": 7,
+  "max_expiry_days": 730,
+  "min_moneyness": 0.5,
+  "max_moneyness": 1.5,
+  "price_tolerance": 0.2,
+  "strike_multiplier": 1.0,
+  "premium_multiplier": 1.0,
+  "provisional": true,
+  "assumptions": "Existing supervisor-supplied options are the source, not replaced by LSEG options. Candidate monthly OG/GC American exercise and dollars per troy ounce with multipliers 1; historical product applicability and original export metadata remain provisional. Actual supplied option expiry is retained after consistency checks; artificial source TTM is not the pricing maturity. Specific futures contract/date settlements plus 30 strictly prior returns; verified warm-up additions never overwrite baseline futures prices. Earlier-date Treasury yields use the documented lagged proxy, not a bootstrapped or point-in-time vintage curve. Missing underlying dates, insufficient consecutive return windows, malformed expiry and sample-filter exclusions are recorded explicitly; no price/date filling. End-of-day settlement reconstruction, not an executable trading forecast. Dataset engineering completion is separate from final research-protocol approval."
+}

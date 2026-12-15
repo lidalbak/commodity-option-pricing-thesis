@@ -1,0 +1,13 @@
+{
+  "_comment": "Configurations chosen by the first-period searches (python -m commodity_options.plans select). lstm_mlp: lowest mean rank of the validation loss over the six markets (candidate c129); per_commodity: each market's lowest validation loss; tft_mlp: the transformer's lowest mean rank (c146).",
+  "lstm_mlp": {"id": "c129", "learning_rate": 0.004246, "lr_gamma": 0.91, "batch_size": 1024, "lstm_hidden": 8, "lstm_layers": 2, "dense_width": 100, "dense_depth": 3, "weight_decay": 0.0001, "leaky_slope": 0.05, "batch_norm_momentum": 0.5, "lookback": 60},
+  "per_commodity": {
+    "copper": {"id": "c095", "learning_rate": 0.045826, "lr_gamma": 0.95, "batch_size": 8192, "lstm_hidden": 64, "lstm_layers": 1, "dense_width": 50, "dense_depth": 6, "weight_decay": 1e-06, "leaky_slope": 0.2, "batch_norm_momentum": 0.5, "lookback": 30},
+    "corn": {"id": "c003", "learning_rate": 0.001585, "lr_gamma": 0.99, "batch_size": 8192, "lstm_hidden": 4, "lstm_layers": 2, "dense_width": 100, "dense_depth": 4, "weight_decay": 1e-06, "leaky_slope": 0.2, "batch_norm_momentum": 0.5, "lookback": 100},
+    "crudeoil": {"id": "c110", "learning_rate": 0.004541, "lr_gamma": 0.99, "batch_size": 2048, "lstm_hidden": 8, "lstm_layers": 3, "dense_width": 400, "dense_depth": 6, "weight_decay": 0.0001, "leaky_slope": 0.1, "batch_norm_momentum": 0.9, "lookback": 140},
+    "gold": {"id": "c101", "learning_rate": 0.03674, "lr_gamma": 0.9, "batch_size": 8192, "lstm_hidden": 8, "lstm_layers": 4, "dense_width": 200, "dense_depth": 2, "weight_decay": 0.0001, "leaky_slope": 0.01, "batch_norm_momentum": 0.99, "lookback": 140},
+    "leanhogs": {"id": "c140", "learning_rate": 0.022862, "lr_gamma": 0.91, "batch_size": 2048, "lstm_hidden": 4, "lstm_layers": 3, "dense_width": 400, "dense_depth": 4, "weight_decay": 0.0001, "leaky_slope": 0.2, "batch_norm_momentum": 0.9, "lookback": 100},
+    "wheat": {"id": "c040", "learning_rate": 0.015964, "lr_gamma": 0.91, "batch_size": 8192, "lstm_hidden": 8, "lstm_layers": 3, "dense_width": 200, "dense_depth": 4, "weight_decay": 1e-05, "leaky_slope": 0.01, "batch_norm_momentum": 0.5, "lookback": 140}
+  },
+  "tft_mlp": {"id": "c146", "learning_rate": 0.000345, "lr_gamma": 0.965, "batch_size": 64, "tft_dimensions": 16, "tft_heads": 1, "tft_layers": 2, "tft_dropout": 0.2, "weight_decay": 0.0, "lookback": 60}
+}

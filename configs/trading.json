@@ -1,0 +1,13 @@
+{
+  "initial_cash": 1000000.0,
+  "mispricing_threshold": 0.15,
+  "position_fraction": 5e-05,
+  "fee_rate": 0.005,
+  "minimum_mid": 0.5,
+  "short_stop_increase": 5.0,
+  "imbalance_limit": 0.1,
+  "fractional_contracts": true,
+  "annual_sessions": 252,
+  "proxy_half_spread_bps": 50.0,
+  "missing_quote_policy": "stale_close"
+}

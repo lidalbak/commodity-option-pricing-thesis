@@ -1,0 +1,27 @@
+{
+  "source": "data/options/leanhogs/normalized.parquet",
+  "source_file_id": "ab7066ab04e6f5d1c759ef87ee827ec82e1d299d9ec784c7b91096c5d36ba2e6",
+  "futures": "data/futures/leanhogs/futures_daily.parquet",
+  "rates": "data/frb_h15_treasury_daily.parquet",
+  "product_config": "configs/products/leanhogs.json",
+  "output": "data/datasets/leanhogs-matched",
+  "start": "2011-01-01",
+  "end": "2022-08-03",
+  "lookback": 30,
+  "annual_sessions": 252.0,
+  "max_rate_age_days": 7,
+  "min_expiry_days": 7,
+  "max_expiry_days": 730,
+  "price_tolerance": 0.05,
+  "representation": "lognormal",
+  "normalization_scale": null,
+  "min_moneyness": 0.5,
+  "max_moneyness": 1.5,
+  "provisional": true,
+  "assumptions": "Bounded engineering sample, not final research approval. Post-transition lean-hog regular monthly options only; no pre1997 live-hog reinterpretation or post2024 serial mapping. Candidate strike factor0.1 is independently controlled from premium factor1. Supplied expiry is in named month. Tolerance two ordinary premium ticks in cents/lb fixed before metrics. Exact futures/date joins, 30 strictly earlier increments, lagged Treasury yield proxy, no filling/continuous futures/source IV or delta inputs. Export provenance remains provisional; see commodity guide.",
+  "source_verification": {
+    "verified": true,
+    "normalized_sha256": "fa69fb4e60fddae00c927ceec794bb426763771cf6cb943fb13b3392604ca9f6",
+    "evidence": "Lossless source-intake full-cell replay, outputs/source-intake/2026-09-17/verified_sources.parquet and intake manifests; confirms bytes/typing, not economic strike display factor."
+  }
+}
